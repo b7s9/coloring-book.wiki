@@ -1,3 +1,8 @@
+# Project Status Report
+
+- [Week 1 Progress Status Report](http://devintaylor.tech/IDM-T380/BlueTeam-Project-Status-Report.pdf)
+
+
 Not sure whether it makes more sense to do a wiki or a "resources.md" document. We can adjust as needed.
 
 ## Resources

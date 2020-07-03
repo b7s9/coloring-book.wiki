@@ -6,3 +6,4 @@
 
 - How to do formatting and stuff using [Github Flavored Markdown](https://guides.github.com/features/mastering-markdown/)
 - How to [control your Github notifications](https://github.com/b7s9/coloring-book/wiki/Control-Your-Notifications) so they don't control you
+- Our [shared Figma document](https://www.figma.com/file/VdoyMjyu0uO3puxYT12vkT/Blue-Team-Coloringbook) including Final style tile

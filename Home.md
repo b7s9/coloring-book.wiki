@@ -12,6 +12,8 @@
 
 - [Week 6 Progress Status Report](http://devintaylor.tech/IDM-T380/BlueTeam-Project-Status-Report6.pdf)
 
+- [Week 7 Progress Status Report](http://devintaylor.tech/IDM-T380/BlueTeam-Project-Status-Report7.pdf)
+
 ## Resources
 
 - How to do formatting and stuff using [Github Flavored Markdown](https://guides.github.com/features/mastering-markdown/)
